@@ -1,0 +1,97 @@
+=== Brute Force Detection Tool ===
+Analysing authentication logs...
+Detection threshold: 5 attempts
+Time window: 60 seconds
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:39:42
+      Attempts in window: 1
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:39:46
+      Attempts in window: 2
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:39:50
+      Attempts in window: 3
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:42:01
+      Attempts in window: 1
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:42:06
+      Attempts in window: 2
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:42:12
+      Attempts in window: 3
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:55:42
+      Attempts in window: 1
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:55:46
+      Attempts in window: 2
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:55:52
+      Attempts in window: 3
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:56:00
+      Attempts in window: 4
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:56:04
+      Attempts in window: 5
+
+=============================================
+[ALERT] Potential brute-force attack!
+Source IP: 127.0.0.1
+Failed attempts: 5
+Time window: 60 seconds
+Detection time: 2026-12-09 02:56:04
+Severity: HIGH
+MITRE ATT&CK: T1110.001
+=============================================
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 02:56:07
+      Attempts in window: 6
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 03:03:22
+      Attempts in window: 1
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 03:03:27
+      Attempts in window: 2
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 03:03:33
+      Attempts in window: 3
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 03:05:32
+      Attempts in window: 1
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 03:05:36
+      Attempts in window: 2
+
+[LOG] Failed login from 127.0.0.1
+      Time: 2026-12-09 03:05:39
+      Attempts in window: 3
+
+
+=== Investigation Summary ===
+Total failed logins: 18
+Successfully parsed: 18
+Unparsed entries: 0
+Unique source IPs: 1
+Security alerts: 1
+Peak attempts from 127.0.0.1: 6
+
+Analysis completed.
